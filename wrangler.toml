@@ -1,0 +1,19 @@
+name = "board-ad-app"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Monetag -> Telegram Mini App zone id (digits only). PASTE YOURS HERE.
+MONETAG_ZONE_ID = "0000000"
+# "interstitial" = rewarded interstitial, "pop" = rewarded popup
+AD_TYPE = "interstitial"
+# Ad SDK script from your Monetag dashboard (change only if Monetag shows a different URL)
+MONETAG_SDK_URL = "https://libtl.com/sdk.js"
+# user must stay at least this many seconds between ad start and completion
+MIN_WATCH_SECONDS = "5"
+# your Render bot URL (no trailing slash)
+BOT_API_URL = "https://your-bot.onrender.com"
+
+# Secrets (do NOT put them here):
+#   wrangler secret put BOT_TOKEN
+#   wrangler secret put SHARED_SECRET     (same value as SHARED_SECRET on Render)
